@@ -10,7 +10,7 @@ on:
       - "scripts/render_profile.py"
       - ".github/workflows/identity.yml"
       - "scripts/fonts/**"
-      - "brand/*.svg"
+      - "brand/**"
 
 permissions:
   contents: write

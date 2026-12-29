@@ -95,43 +95,7 @@ FEATURED_DESC = {
     ],
 }
 
-# Background-free 68-col ASCII portrait silhouette (rows 3..36)
-PORTRAIT_LINES = [
-    "                       mqhW%oqobk#8#Z",
-    "                   WWw&aWL8W*8W8&&&*8a80",
-    "               Oou0XfmtvYJ8Ldk#Qk8&WW8&W&#",
-    "              ZMJ0XUL&M@pbB88&&&bqhW&&&8&8%Z",
-    "             ZQv#ah&p%a*hZmO0Zpb*k#8&888&8%%X",
-    "            XbOzb88aLv{->!l><i_?}(txumpM#%%%8",
-    "            oBkObb(<l>;,:;!I!~>?}(||{xCLqW&88",
-    "             %p8[~!l`:^\"^^:>l~]]1)1()vJLd*M&BO",
-    "             %o_+++i:IIIl<,iii~<[}1(\\fJpdhoW&%",
-    "              q][<_>!l:lIl^`,![[tfvcufuZdkbpp*",
-    "              m/{]?~I\":;^!;;{npWBoXtYmZbpOqohk",
-    "              wZ1-{\\Lhbn(}^+X*%8OO1$8BmZZmwhoowX8",
-    "               Z1uwr~O&8ozl^]kMCrvfJdUr|(zOqhkwqW",
-    "               mr/|Ua@dcc_!`-qqv|?!!:\"~](Xwkqb8pb",
-    "                 }|1uC>,:ll^I|qq/<l,!!~[rLpbdo%W",
-    "                 }_,;;;^,il.'-ZLqt;;i~1fUZb*b#d8",
-    "                 |i:\",\",\".^?%frbB%pr1-_?[UwpkppWwb",
-    "                  |1ill;;\"<r(-uJkUXq&kcCwwbhk",
-    "                   \\t+~fvq<)|-\\uq&B@YZZqawdka",
-    "                    |-+o&ab<^'.]zwwct1Jqmpbko",
-    "                     ({]f!?|vpbhZx\\1(nqwwkbob",
-    "                      f\\1i!<,<+?J/U\\xOkWbkohpZ",
-    "                       mnw\\{~uXhZo#aqW&whbhkpq",
-    "                       i+XoW*&oBB#$%%#*#ooahkk8W",
-    "                     k@iI+[rk%8B%%B&Wo*M##ohko8W&",
-    "                    Q&8_-^:,)|/nzCqk**MMoao**&%&&B",
-    "                   Cp@$l\":\"l>{)\\tz0OOp0JOwbMM&a#&%%*a*",
-    "                  QUh*B?:\":i:l}[/nxnnX}(c0kobbdo8W%dmC0Uzd",
-    "                -OYYqq%X_\"!<;>l<+~}1\\|{)YkkLCOOMW8%kZQYZ|_\\Ucd",
-    "           \\1+1i?QzvX0a8t~>>i_+-{)f(1[[rJkntC%8b&&8*OZ0nt{+[U(f1tM",
-    "       \\|t-]?\\l+LXbBB#Ydp|?>i^l--)([><tCwc}pB%&8o88&qLLJf>+??r\\|{(bh",
-    "   Qq#(]~l</{_<~LBB%%B&*ppX~,;^<_?I<l]ncf[bB888&@&%MbZJJ{\\1!<\\}r<>d#",
-    "0Mp**_?]>!~~_!<\"w8aoQJQvUk8#OU\"l}l`'^|]?CmhO&8&&MhULXX\\-]{\":<+n1[qa",
-    "hbkk<l;:<~l_?>~_-ihvftfuxCC#bwM%1<\",l,`*qphO%%WMMo||r}[(>}}-}:()>i&o",
-]
+PORTRAIT_DATA = json.loads((ROOT / "brand/portrait-ascii.json").read_text(encoding="utf-8"))
 
 # ---------------------------------------------------------------- palette
 # Obsidian & Champagne Gold (matching Marwan's portfolio design system)
@@ -157,7 +121,11 @@ THEMES = {
         DUST="#D4AF37",
         DUST_OP="0.28",
         MARK="mark-dark.svg",
-        ASCII_STOPS=("#FFF4D0", "#F5E6AD", "#D4AF37", "#9A7B38"),
+        PORTRAIT_KEY="dark",
+        ASCII_BG="#5A76A8",
+        ASCII_BG_OP="0.62",
+        ASCII_FG_WEIGHT="600",
+        ASCII_STOPS=("#FFF9E2", "#F5E6AD", "#D4AF37", "#B8902E"),
         # contribution nodes: (radius, color, opacity)
         STARS=[
             (1.5, "#3E3A32", 0.78),
@@ -189,7 +157,11 @@ THEMES = {
         DUST="#9A7422",
         DUST_OP="0.22",
         MARK="mark-light.svg",
-        ASCII_STOPS=("#7A5A14", "#9A7422", "#6E5114", "#3E2E0C"),
+        PORTRAIT_KEY="light",
+        ASCII_BG="#667DA3",
+        ASCII_BG_OP="0.46",
+        ASCII_FG_WEIGHT="700",
+        ASCII_STOPS=("#141008", "#3D2C0C", "#6E5014", "#1A140A"),
         STARS=[
             (1.3, "#DDD5C2", 0.90),
             (2.2, "#DEC88A", 1.00),
@@ -376,7 +348,7 @@ def brand_mark(x0: float, y0: float, size: float) -> str:
 # ---------------------------------------------------------------- panels
 def hero(user: dict) -> str:
     w, h = W, 248
-    fx0, fy0, fw, fh = 26, 22, 190, 204
+    fx0, fy0, fw, fh = 24, 22, 196, 204
     c0, c1, c2, c3 = T["ASCII_STOPS"]
 
     defs = (
@@ -384,7 +356,7 @@ def hero(user: dict) -> str:
         + panel_defs()
         + f'<linearGradient id="asciiGold" x1="0%" y1="0%" x2="0%" y2="100%">'
         f'<stop offset="0%" stop-color="{c0}"/>'
-        f'<stop offset="32%" stop-color="{c1}"/>'
+        f'<stop offset="35%" stop-color="{c1}"/>'
         f'<stop offset="72%" stop-color="{c2}"/>'
         f'<stop offset="100%" stop-color="{c3}"/>'
         f"</linearGradient>"
@@ -393,40 +365,40 @@ def hero(user: dict) -> str:
         f'<stop offset="100%" stop-color="{T["ACCENT"]}" stop-opacity="0"/>'
         f"</radialGradient>"
         + f'<clipPath id="portraitClip">'
-        f'<rect x="{fx0+2}" y="{fy0+2}" width="{fw-4}" height="{fh-4}" rx="18"/>'
+        f'<rect x="{fx0+1}" y="{fy0+1}" width="{fw-2}" height="{fh-2}" rx="19"/>'
         f"</clipPath>"
         + "</defs>"
     )
 
-    # Render background-free ASCII portrait inside the glass frame.
-    # Position each row numerically by leading spaces so whitespace never collapses in <img>.
-    font_sz = 4.45
-    char_w = font_sz * 0.602  # monospace advance width
-    grid_w = 68 * char_w
-    px = fx0 + (fw - grid_w) / 2.0
-    py = fy0 + 18.0
-    line_step = 5.45
+    # Dual-layer ASCII portrait generated from personal-photo.jpeg:
+    # Contrasting cool slate-blue ASCII background + warm Champagne Gold foreground.
+    cols = PORTRAIT_DATA["cols"]
+    rows_data = PORTRAIT_DATA[T["PORTRAIT_KEY"]]
+    font_sz = 4.4
+    char_w = font_sz * 0.602
+    line_step = 4.48
+    px = fx0 + (fw - cols * char_w) / 2.0
+    py = fy0 + (fh - len(rows_data) * line_step) / 2.0 + 3.4
     ascii_rows = ""
-    for i, line in enumerate(PORTRAIT_LINES):
-        stripped = line.lstrip(" ")
-        if not stripped:
-            continue
-        lead = len(line) - len(stripped)
-        lx = px + lead * char_w
-        ascii_rows += f'<text x="{lx:.2f}" y="{py + i * line_step:.2f}">{x(stripped)}</text>'
+    for i, runs in enumerate(rows_data):
+        tspans = "".join(
+            f'<tspan class="{"af" if is_f else "ab"}">{x(txt)}</tspan>'
+            for is_f, txt in runs
+        )
+        ascii_rows += f'<text x="{px:.2f}" y="{py + i * line_step:.2f}">{tspans}</text>'
+
     portrait_box = (
         f'<rect x="{fx0}" y="{fy0}" width="{fw}" height="{fh}" rx="20" '
         f'fill="{T["CARD"]}" stroke="{T["CHIP_STROKE"]}"/>'
         f'<rect x="{fx0+1}" y="{fy0+1}" width="{fw-2}" height="{fh-2}" rx="19" fill="url(#portraitGlow)"/>'
-        # Subtle corner blueprint nodes
-        f'<circle cx="{fx0+12}" cy="{fy0+12}" r="1.5" fill="{T["ACCENT"]}" opacity="0.45"/>'
-        f'<circle cx="{fx0+fw-12}" cy="{fy0+12}" r="1.5" fill="{T["ACCENT"]}" opacity="0.45"/>'
         f'<g clip-path="url(#portraitClip)">'
-        f'<g class="m ascii" font-size="{font_sz}" fill="url(#asciiGold)" xml:space="preserve">{ascii_rows}</g>'
+        f'<g class="m ascii" font-size="{font_sz}" xml:space="preserve">{ascii_rows}</g>'
         f"</g>"
+        f'<rect x="{fx0+0.5}" y="{fy0+0.5}" width="{fw-1}" height="{fh-1}" rx="20" '
+        f'fill="none" stroke="{T["CHIP_STROKE"]}"/>'
     )
 
-    tx = 242
+    tx = 246
     body = defs + panel(w, h) + dust([(612, 30, 1.4), (812, 118, 1.2), (566, 224, 1.1)])
     body += portrait_box
     body += (
@@ -460,8 +432,10 @@ def hero(user: dict) -> str:
         )
 
     style = (
-        ".ascii{white-space:pre;animation:pulse 4.2s ease-in-out infinite}"
-        "@keyframes pulse{0%,100%{opacity:1}50%{opacity:.86}}"
+        f".ascii{{white-space:pre}}"
+        f".ab{{fill:{T['ASCII_BG']};opacity:{T['ASCII_BG_OP']}}}"
+        f".af{{fill:url(#asciiGold);font-weight:{T['ASCII_FG_WEIGHT']};animation:pulse 4.2s ease-in-out infinite}}"
+        "@keyframes pulse{0%,100%{opacity:1}50%{opacity:.88}}"
     )
     return svg(w, h, body, f"{NAME}. {TAGLINE} {' '.join(PITCH)}", style, display=True)
 
