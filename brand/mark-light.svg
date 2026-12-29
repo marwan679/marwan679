@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <defs>
+    <radialGradient id="mgBgL" cx="50%" cy="50%" r="70%">
+      <stop offset="0%" stop-color="#FAF7F0"/>
+      <stop offset="100%" stop-color="#EFE7D5"/>
+    </radialGradient>
+    <linearGradient id="mgGoldL" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#C69D3A"/>
+      <stop offset="55%" stop-color="#9A7422"/>
+      <stop offset="100%" stop-color="#6B4E12"/>
+    </linearGradient>
+    <linearGradient id="mgStrokeL" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#B89333" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#9A7422" stop-opacity="0.4"/>
+    </linearGradient>
+  </defs>
+  <rect x="24" y="24" width="464" height="464" rx="112" fill="url(#mgBgL)" stroke="url(#mgStrokeL)" stroke-width="18"/>
+  <circle cx="160" cy="160" r="8" fill="#9A7422" opacity="0.35"/>
+  <circle cx="352" cy="160" r="8" fill="#9A7422" opacity="0.35"/>
+  <circle cx="160" cy="352" r="8" fill="#9A7422" opacity="0.35"/>
+  <circle cx="352" cy="352" r="8" fill="#9A7422" opacity="0.35"/>
+  <g fill="none" stroke="url(#mgGoldL)" stroke-width="34" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M 145 335 L 145 185 L 256 275 L 367 185 L 367 335"/>
+  </g>
+  <circle cx="256" cy="275" r="18" fill="#18181F"/>
+  <circle cx="145" cy="185" r="14" fill="#9A7422"/>
+  <circle cx="367" cy="185" r="14" fill="#9A7422"/>
+</svg>

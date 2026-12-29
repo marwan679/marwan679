@@ -1,8 +1,21 @@
-<picture>
-  <!-- Dark Mode SVG -->
-  <source media="(prefers-color-scheme: dark)" srcset="assets/profile-card-dark.svg">
-  <!-- Light Mode SVG -->
-  <source media="(prefers-color-scheme: light)" srcset="assets/profile-card-light.svg">
-  <!-- Fallback -->
-  <img alt="Marwan Gamal - Applied AI Engineer Banner" src="assets/profile-card-dark.svg" width="100%">
-</picture>
+<div align="center">
+
+<picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/marwan679/marwan679/identity/hero-light.svg"><img src="https://raw.githubusercontent.com/marwan679/marwan679/identity/hero.svg" alt="Marwan Gamal. Applied AI Engineer &amp; ML Specialist. I engineer production RAG systems, autonomous multi-agent workflows, custom embeddings, and multimodal speech &amp; vision AI." width="100%" /></picture>
+
+<a href="https://marwangamal.is-a.dev"><picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/marwan679/marwan679/identity/chip-portfolio-light.svg"><img src="https://raw.githubusercontent.com/marwan679/marwan679/identity/chip-portfolio.svg" alt="Portfolio" /></picture></a> <a href="https://www.linkedin.com/in/marwan-gamal-msc-5b40b4280"><picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/marwan679/marwan679/identity/chip-linkedin-light.svg"><img src="https://raw.githubusercontent.com/marwan679/marwan679/identity/chip-linkedin.svg" alt="LinkedIn" /></picture></a> <a href="mailto:marawangamal229@gmail.com"><picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/marwan679/marwan679/identity/chip-email-light.svg"><img src="https://raw.githubusercontent.com/marwan679/marwan679/identity/chip-email.svg" alt="Email" /></picture></a> <a href="https://marwangamal.is-a.dev/Marwan_Gamal_AIEngineer.pdf"><picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/marwan679/marwan679/identity/chip-resume-light.svg"><img src="https://raw.githubusercontent.com/marwan679/marwan679/identity/chip-resume.svg" alt="Resume" /></picture></a>
+
+<picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/marwan679/marwan679/identity/stack-light.svg"><img src="https://raw.githubusercontent.com/marwan679/marwan679/identity/stack.svg" alt="Stack" width="100%" /></picture>
+
+<picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/marwan679/marwan679/identity/contributions-light.svg"><img src="https://raw.githubusercontent.com/marwan679/marwan679/identity/contributions.svg" alt="Contributions in the last year" width="100%" /></picture>
+
+<a href="https://gitranks.com/profile/marwan679"><picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/marwan679/marwan679/identity/ranks-light.svg"><img src="https://raw.githubusercontent.com/marwan679/marwan679/identity/ranks.svg" alt="My GitHub ranks on GitRanks, updated daily" width="100%" /></picture></a>
+
+<picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/marwan679/marwan679/identity/domains-light.svg"><img src="https://raw.githubusercontent.com/marwan679/marwan679/identity/domains.svg" alt="Focus areas across public repositories" width="49%" /></picture> <a href="https://github.com/marwan679?tab=repositories"><picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/marwan679/marwan679/identity/recent-light.svg"><img src="https://raw.githubusercontent.com/marwan679/marwan679/identity/recent.svg" alt="Recently pushed repositories" width="49%" /></picture></a>
+
+<picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/marwan679/marwan679/identity/section-work-light.svg"><img src="https://raw.githubusercontent.com/marwan679/marwan679/identity/section-work.svg" alt="Selected work" width="100%" /></picture>
+
+<a href="https://github.com/marwan679/Milestone1_FinCon_RAG"><picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/marwan679/marwan679/identity/project-1-light.svg"><img src="https://raw.githubusercontent.com/marwan679/marwan679/identity/project-1.svg" alt="FinCon RAG: Hybrid BM25 &amp; ChromaDB financial RAG system" width="32%" /></picture></a> <a href="https://github.com/marwan679/Fine-Tuning-for-Reasoning"><picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/marwan679/marwan679/identity/project-2-light.svg"><img src="https://raw.githubusercontent.com/marwan679/marwan679/identity/project-2.svg" alt="GRPO Reasoning: Gemma 3 1B Instruct fine-tuned with Unsloth &amp; TRL GRPO" width="32%" /></picture></a> <a href="https://github.com/marwan679/Egyptian-Arabic-BGE-M3-Embeddings"><picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/marwan679/marwan679/identity/project-3-light.svg"><img src="https://raw.githubusercontent.com/marwan679/marwan679/identity/project-3.svg" alt="Arabic BGE-M3: Fine-tuned Egyptian Arabic embeddings" width="32%" /></picture></a>
+
+<picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/marwan679/marwan679/identity/footer-light.svg"><img src="https://raw.githubusercontent.com/marwan679/marwan679/identity/footer.svg" alt="Thanks for visiting" width="100%" /></picture>
+
+</div>
