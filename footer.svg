@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="46" viewBox="0 0 840 46" role="img" aria-label="Thanks for visiting"><style>.m{font-family:'JetBrains Mono','Fira Code','SF Mono',Menlo,Consolas,'Liberation Mono',monospace}.s{font-family:'Plus Jakarta Sans','Inter','Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif}.f{font-family:OutfitDisplay,'Outfit','Inter','Segoe UI',sans-serif;font-weight:700}</style><line x1="0" y1="23" x2="257.2" y2="23" stroke="#2C2820"/><line x1="582.8" y1="23" x2="840" y2="23" stroke="#2C2820"/><svg x="273.2" y="10.0" width="26" height="26" viewBox="0 0 512 512">
+  <defs>
+    <radialGradient id="mgBgD" cx="50%" cy="50%" r="70%">
+      <stop offset="0%" stop-color="#181820"/>
+      <stop offset="100%" stop-color="#0A0A0C"/>
+    </radialGradient>
+    <linearGradient id="mgGoldD" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFF4D0"/>
+      <stop offset="35%" stop-color="#F5E6AD"/>
+      <stop offset="70%" stop-color="#D4AF37"/>
+      <stop offset="100%" stop-color="#9A7B38"/>
+    </linearGradient>
+    <linearGradient id="mgStrokeD" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F5E6AD" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#D4AF37" stop-opacity="0.35"/>
+    </linearGradient>
+  </defs>
+  <rect x="24" y="24" width="464" height="464" rx="112" fill="url(#mgBgD)" stroke="url(#mgStrokeD)" stroke-width="18"/>
+  <circle cx="160" cy="160" r="8" fill="#D4AF37" opacity="0.4"/>
+  <circle cx="352" cy="160" r="8" fill="#D4AF37" opacity="0.4"/>
+  <circle cx="160" cy="352" r="8" fill="#D4AF37" opacity="0.4"/>
+  <circle cx="352" cy="352" r="8" fill="#D4AF37" opacity="0.4"/>
+  <g fill="none" stroke="url(#mgGoldD)" stroke-width="34" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M 145 335 L 145 185 L 256 275 L 367 185 L 367 335"/>
+  </g>
+  <circle cx="256" cy="275" r="18" fill="#FFF4D0"/>
+  <circle cx="145" cy="185" r="14" fill="#D4AF37"/>
+  <circle cx="367" cy="185" r="14" fill="#D4AF37"/>
+</svg><text x="309.2" y="27" class="s" font-size="11.5" fill="#6E6C66">Updated 2 Jan 2027 · thanks for visiting</text></svg>
